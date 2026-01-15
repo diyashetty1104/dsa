@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apex | Spatial Indexing Engine</title>
+    <style>
+        body { background: #1a1a1a; color: white; font-family: sans-serif; display: flex; flex-direction: column; align-items: center; }
+        canvas { background: #000; border: 2px solid #444; cursor: crosshair; box-shadow: 0 0 20px rgba(0,0,0,0.5); }
+        .stats { margin: 20px; display: flex; gap: 20px; font-size: 1.2rem; }
+        .highlight { color: #00ff88; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Apex Geofencing Engine</h1>
+    <div class="stats">
+        <div>Drivers: <span id="count" class="highlight">0</span></div>
+        <div>In Zone: <span id="inZone" class="highlight" style="color: #ff4444;">0</span></div>
+    </div>
+    <canvas id="canvas"></canvas>
+    <p>Move your mouse to move the <b style="color:#00ff88">Geofence</b>. Click to add more drivers.</p>
+
+    <script src="quadtree.js"></script>
+</body>
+</html>
